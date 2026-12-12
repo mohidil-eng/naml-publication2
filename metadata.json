@@ -1,0 +1,6 @@
+{
+  "name": "Naml Publications",
+  "description": "Independent publisher of Islamic children's chapter books — The Tiny Compass series.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
